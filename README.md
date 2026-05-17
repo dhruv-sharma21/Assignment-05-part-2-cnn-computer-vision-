@@ -1,6 +1,6 @@
 # Part 2 — CNN Computer Vision: Manufacturing Defect Classification
 
-> **Dataset Source:** Synthetic Manufacturing Defect Image Dataset  
+> **Dataset Source:** [Synthetic Manufacturing Defect Image Dataset ](https://drive.google.com/drive/folders/17xoSIAe-24-18iJiN3zKPqJl-RNDqIeW?usp=drive_link) 
 > Provided as part of the course assignment.  
 > Original file: `part_2_cnn_computer_vision-20260512T085851Z-3-001.zip`
 
